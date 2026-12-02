@@ -9,6 +9,10 @@ The Component Library standardizes the look and feel of web elements, and makes 
 
 See [this documentation](https://www.uri.edu/wordpress/components/) to learn about components and how to use them.
 
+## Whatn's new in 5.3.5 
+
+CL 5.3.5 fixes the editor iframe styles for the Promo and Date component. 
+
 ## What's new 5.3.4
 
 Cl 5.3.4 includes compatibility changes for the editor iframe in Wordpress 7.1.x. 
@@ -70,6 +74,6 @@ __Contributors:__ [bjcfuller](https://github.com/bjcfuller), [johnpennypacker](h
 __Tags:__ plugins, shortcodes  
 __Requires at least:__ 5.8  
 __Tested up to:__ 7.1.5 
-__Stable tag:__ 5.3.4 
+__Stable tag:__ 5.3.5 
 __License:__ GPL-3.0  
 __Licence URI:__ https://www.gnu.org/licenses/gpl-3.0.html
