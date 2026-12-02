@@ -247,7 +247,7 @@
 
 	/** DATES **/
 
-	.editor-styles-wrapper .cl-date {
+	.cl-date {
 
 		.cl-date-content-wrapper:after {
 			background-image: none;
@@ -402,10 +402,12 @@
 	.cl-panel .meta {
         position: relative;
     }
-
+	
 	.editor-styles-wrapper .cl-panel-super .cl-button textarea::placeholder {
 		color: rgba(255,255,255,.3);
 	}
+		
+		
 
 	// Disable superpanel blur in the editor for performance reasons
 	@supports ( filter: blur(0) ) {
@@ -418,7 +420,7 @@
 
 	/** PROMOS **/
 
-	.editor-styles-wrapper .cl-promo {
+	.cl-promo {
 
 		h1, p {
 
